@@ -1,0 +1,41 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE/editor folders
+.vscode/
+.idea/
+*.iml
+
+# Java / Spring Boot
+backend_taskflow/target/
+backend_taskflow/.classpath
+backend_taskflow/.project
+backend_taskflow/.settings/
+backend_taskflow/.factorypath
+
+# Node / Next.js
+frontend_taskflow/node_modules/
+frontend_taskflow/.next/
+frontend_taskflow/out/
+frontend_taskflow/dist/
+frontend_taskflow/coverage/
+frontend_taskflow/.turbo/
+frontend_taskflow/.vercel/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build artifacts
+build/
+dist/
+coverage/

@@ -1,0 +1,12 @@
+CREATE TABLE board_invites (
+    id UUID PRIMARY KEY,
+    board_id UUID NOT NULL,
+    invited_by_id UUID NOT NULL,
+    email VARCHAR(255) NOT NULL,
+    token VARCHAR(255) NOT NULL UNIQUE,
+    status VARCHAR(50) NOT NULL,
+    expires_at TIMESTAMP WITHOUT TIME ZONE NOT NULL,
+    created_at TIMESTAMP WITHOUT TIME ZONE NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT fk_invite_board FOREIGN KEY (board_id) REFERENCES boards (id) ON DELETE CASCADE,
+    CONSTRAINT fk_invite_sender FOREIGN KEY (invited_by_id) REFERENCES users (id) ON DELETE CASCADE
+);
